@@ -1,0 +1,209 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "Agriculture",
+    "description": "Income support of ₹6,000 per year (in 3 installments of ₹2,000) directly to bank accounts of eligible farmer families.",
+    "eligibility": {
+      "occupation": ["farmer"],
+      "landOwner": true,
+      "excludes": ["institutional landholders", "serving/retired government employees with pension above a threshold", "income tax payers"]
+    },
+    "applyLink": "https://pmkisan.gov.in"
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat – PM Jan Arogya Yojana (PM-JAY)",
+    "category": "Health",
+    "description": "Free health insurance cover of up to ₹5 lakh per family per year for secondary and tertiary hospitalization.",
+    "eligibility": {
+      "incomeRange": "low-income / SECC-2011 deprivation criteria",
+      "note": "Primarily targets economically vulnerable families identified via SECC 2011 database; also extended to senior citizens 70+ regardless of income under a 2024 expansion."
+    },
+    "applyLink": "https://pmjay.gov.in"
+  },
+  {
+    "id": "pmay",
+    "name": "PM Awas Yojana (PMAY)",
+    "category": "Housing",
+    "description": "Financial assistance for construction/purchase of a house, including interest subsidy on home loans (Urban and Gramin variants).",
+    "eligibility": {
+      "incomeRange": "EWS/LIG/MIG categories (income caps vary by variant)",
+      "note": "Applicant or family should not already own a pucca house."
+    },
+    "applyLink": "https://pmaymis.gov.in"
+  },
+  {
+    "id": "pm-surya-ghar",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "category": "Energy",
+    "description": "Subsidy for rooftop solar installation, aiming to provide up to 300 units of free electricity per month to eligible households.",
+    "eligibility": {
+      "housing": "own house with roof suitable for solar panel installation",
+      "note": "Open to all residential households; subsidy amount varies by system size."
+    },
+    "applyLink": "https://pmsuryaghar.gov.in"
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "Sukanya Samriddhi Yojana",
+    "category": "Women & Girls",
+    "description": "Small savings scheme for the education and marriage expenses of a girl child, offering a high fixed interest rate.",
+    "eligibility": {
+      "gender": "female",
+      "ageMax": 10,
+      "note": "Account opened by parent/guardian in the name of a girl child below 10 years."
+    },
+    "applyLink": "https://www.india.gov.in/spotlight/sukanya-samriddhi-yojana"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "category": "Finance & Pension",
+    "description": "Voluntary pension scheme for unorganized sector workers, guaranteeing a fixed monthly pension after age 60.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 40,
+      "occupation": ["unorganized sector worker", "no formal pension coverage"]
+    },
+    "applyLink": "https://npscra.nsdl.co.in/nps-swavalamban.php"
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India Scheme",
+    "category": "Employment & MSME",
+    "description": "Bank loans between ₹10 lakh and ₹1 crore for setting up a new enterprise, targeted at SC/ST and women entrepreneurs.",
+    "eligibility": {
+      "category": ["SC", "ST", "women"],
+      "occupation": ["first-time entrepreneur"],
+      "businessStatus": "greenfield (new) enterprise in manufacturing, services, trading, or allied agriculture"
+    },
+    "applyLink": "https://www.standupmitra.in"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma Yojana",
+    "category": "Employment & MSME",
+    "description": "End-to-end support (skill training, toolkit incentive, collateral-free loans) for traditional artisans and craftspeople across 18 trades.",
+    "eligibility": {
+      "occupation": ["traditional artisan/craftsperson"],
+      "trades": ["carpentry", "blacksmithing", "pottery", "and 15 other listed trades"]
+    },
+    "applyLink": "https://pmvishwakarma.gov.in"
+  },
+  {
+    "id": "mission-vatsalya",
+    "name": "Mission Vatsalya",
+    "category": "Child Welfare",
+    "description": "Umbrella scheme for child protection and welfare services, supporting orphaned children and those in difficult circumstances.",
+    "eligibility": {
+      "ageMax": 18,
+      "targetGroup": ["orphaned children", "children in conflict with law", "children needing protection/care"]
+    },
+    "applyLink": "https://wcd.nic.in/mission-vatsalya"
+  },
+  {
+    "id": "national-scholarship-portal",
+    "name": "National Scholarship Portal Schemes (Pre-Matric/Post-Matric)",
+    "category": "Education",
+    "description": "Central scholarships covering tuition and maintenance costs for students from SC/ST/OBC/minority/EWS backgrounds.",
+    "eligibility": {
+      "occupation": ["student"],
+      "category": ["SC", "ST", "OBC", "minority", "EWS"],
+      "incomeRange": "family income below scheme-specific cap (commonly ₹2.5 lakh/year)"
+    },
+    "applyLink": "https://scholarships.gov.in"
+  },
+  {
+    "id": "pm-yasasvi",
+    "name": "PM YASASVI Scholarship",
+    "category": "Education",
+    "description": "Scholarship for OBC, EBC, and DNT students studying in classes 9-12, covering school and hostel expenses.",
+    "eligibility": {
+      "occupation": ["student"],
+      "classRange": "9-12",
+      "category": ["OBC", "EBC", "DNT"],
+      "incomeRange": "family income below ₹2.5 lakh/year"
+    },
+    "applyLink": "https://yet.nta.ac.in"
+  },
+  {
+    "id": "beti-bachao-beti-padhao",
+    "name": "Beti Bachao Beti Padhao",
+    "category": "Women & Girls",
+    "description": "National awareness and welfare programme aimed at improving the survival, education, and empowerment of girl children.",
+    "eligibility": {
+      "gender": "female",
+      "note": "Awareness and convergence scheme; benefits accessed via linked local programmes rather than direct individual application."
+    },
+    "applyLink": "https://wcd.nic.in/bbbp-scheme"
+  },
+  {
+    "id": "e-shram",
+    "name": "e-Shram Card (Unorganised Workers)",
+    "category": "Employment",
+    "description": "Registration for unorganized sector workers, enabling access to social security benefits, insurance, and welfare scheme linkages.",
+    "eligibility": {
+      "ageMin": 16,
+      "ageMax": 59,
+      "occupation": ["unorganized sector worker (construction, domestic work, street vending, gig work, etc.)"]
+    },
+    "applyLink": "https://eshram.gov.in"
+  },
+  {
+    "id": "ujjwala-yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "category": "Energy",
+    "description": "Provides free LPG gas connections to women from below-poverty-line households, replacing traditional cooking fuels.",
+    "eligibility": {
+      "gender": "female",
+      "incomeRange": "BPL household",
+      "note": "Applicant must not already have an LPG connection in the household."
+    },
+    "applyLink": "https://www.pmuy.gov.in"
+  },
+  {
+    "id": "national-pension-scheme-senior",
+    "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "category": "Senior Citizens",
+    "description": "Monthly pension for elderly citizens below the poverty line.",
+    "eligibility": {
+      "ageMin": 60,
+      "incomeRange": "BPL household"
+    },
+    "applyLink": "https://nsap.nic.in"
+  },
+  {
+    "id": "pm-mudra-yojana",
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "category": "Employment & MSME",
+    "description": "Collateral-free loans up to ₹10 lakh for micro and small business units under three categories (Shishu, Kishor, Tarun).",
+    "eligibility": {
+      "occupation": ["non-farm micro/small enterprise owner or aspiring entrepreneur"],
+      "businessSize": "micro/small enterprise"
+    },
+    "applyLink": "https://www.mudra.org.in"
+  },
+  {
+    "id": "skill-india-pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "category": "Education & Skilling",
+    "description": "Free short-term skill training with certification, aimed at improving employability of youth.",
+    "eligibility": {
+      "ageMin": 15,
+      "ageMax": 45,
+      "occupation": ["unemployed or school/college dropout youth seeking skill training"]
+    },
+    "applyLink": "https://www.pmkvyofficial.org"
+  },
+  {
+    "id": "pm-jan-dhan-yojana",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "category": "Finance",
+    "description": "Zero-balance bank account scheme providing access to banking, insurance, and pension services for the unbanked.",
+    "eligibility": {
+      "note": "Open to any Indian citizen without an existing bank account; no minimum balance required."
+    },
+    "applyLink": "https://pmjdy.gov.in"
+  }
+]
